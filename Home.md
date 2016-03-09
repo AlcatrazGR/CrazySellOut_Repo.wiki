@@ -17,5 +17,5 @@ You can view all the offerings in a drop down expandable list showing all the pr
 ***
 You can add your product offerings into the system that way advertising your store and bringing new customers. You can also view / compare the offerings that other users have added and alter / change your previously added offerings.
 
- 
 ![](https://github.com/AlcatrazGR/CrazySellOut_Repo/blob/master/CrazySellOut/CrazySellOut%20Application%20Images/device-2016-03-09-101826.jpg) 
+![](https://github.com/AlcatrazGR/CrazySellOut_Repo/blob/master/CrazySellOut/CrazySellOut%20Application%20Images/device-2016-03-09-101734.png) 
